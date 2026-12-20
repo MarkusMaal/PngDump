@@ -6,6 +6,8 @@ Simple tool for analyzing PNG files. The following types of PNG are supported:
 - RGBTriplet (8 bpc)
 - Indexed 8-bit (8 bpc)
 
+Usage: ./PngAnalysis <path to .png file>
+
 HDR images and lower than 8-bit depth images are not supported. Trying to decode these types of files may not fully work.
 
 The following stages of decoding are performed:
@@ -17,7 +19,7 @@ The following stages of decoding are performed:
   * IEND to determine the end of the image
   * Information on these and other unknown chunks is recorded into "Metadata.txt" file
 * IDAT decompression
-  * Relies on ZLib library from Nuget for decompressing IDAT chunks
+  * Relies on [ZLib extended library](https://github.com/celophi/zlib.extended) from [Nuget](https://nuget.org) for decompressing IDAT chunks
   * Raw decompressed IDAT chunk is saved as "DecompressedIDAT.DAT"
   * Write ZLib decompression result to "Metadata.txt"
 * Image reconstruction
@@ -25,7 +27,6 @@ The following stages of decoding are performed:
   * Processed and unfiltered image is saved as "ProcessedIDATUnfiltered.DAT" (raw data) and "DecodedBitmap.bmp" (viewable image)
   * The filter method used for each row is recorded within the "Metadata.txt" file (repeated filter methods are not recorded, so if lines 2-4 use the same method, only line 2 is mentioned within this text file)
 
-Usage: ./PngAnalysis <path to .png file>
 
 ## Compiling
 

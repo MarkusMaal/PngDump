@@ -1,12 +1,12 @@
 # PngDump
 
-Simple tool for analyzing PNG files. The following types of PNG are supported:
+Usage: ./PngAnalysis <path to .png file>
+
+This is a simple tool for analyzing PNG files. The following types of PNG are supported:
 
 - RGBA array (8 bpc)
 - RGBTriplet (8 bpc)
 - Indexed 8-bit (8 bpc)
-
-Usage: ./PngAnalysis <path to .png file>
 
 HDR images and lower than 8-bit depth images are not supported. Trying to decode these types of files may not fully work.
 

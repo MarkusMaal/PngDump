@@ -34,3 +34,10 @@ The project can be compiled using [dotnet tooling](https://dotnet.microsoft.com/
 * `dotnet publish -c Release -o out -p:PublishReadyToRun=true -p:PublishSingleFile=true -p:PublishTrimmed=true --self-contained true -p:IncludeNativeLibrariesForSelfExtract=true -p:DebugSymbols=false`
 
 For quick debugging, you may want to use `dotnet run` instead, which will also use Debug configuration by default. 
+
+## External sources
+
+* PNG file format specification: [https://www.w3.org/TR/png-3/](https://www.w3.org/TR/png-3/)
+* Microsoft .NET download: [https://dotnet.microsoft.com/en-us/download](https://dotnet.microsoft.com/en-us/download)
+* ZLib.Extended library: [https://github.com/celophi/zlib.extended](https://github.com/celophi/zlib.extended)
+* Nuget: [https://nuget.org/](https://nuget.org)
